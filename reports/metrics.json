@@ -1,0 +1,85 @@
+{
+  "best_model": "Logistic Regression",
+  "n_train": 1047,
+  "n_test": 262,
+  "cross_validation": [
+    {
+      "model": "Logistic Regression",
+      "accuracy_mean": 0.8023,
+      "accuracy_std": 0.0184,
+      "roc_auc_mean": 0.849,
+      "roc_auc_std": 0.0095,
+      "f1_mean": 0.7368,
+      "f1_std": 0.0246
+    },
+    {
+      "model": "Gradient Boosting",
+      "accuracy_mean": 0.7928,
+      "accuracy_std": 0.024,
+      "roc_auc_mean": 0.8472,
+      "roc_auc_std": 0.0099,
+      "f1_mean": 0.712,
+      "f1_std": 0.0303
+    },
+    {
+      "model": "Random Forest",
+      "accuracy_mean": 0.7994,
+      "accuracy_std": 0.0121,
+      "roc_auc_mean": 0.8457,
+      "roc_auc_std": 0.0125,
+      "f1_mean": 0.7154,
+      "f1_std": 0.0256
+    },
+    {
+      "model": "Gender baseline",
+      "accuracy_mean": 0.7746,
+      "accuracy_std": 0.0239,
+      "roc_auc_mean": 0.7546,
+      "roc_auc_std": 0.0248,
+      "f1_mean": 0.6941,
+      "f1_std": 0.0324
+    }
+  ],
+  "test": {
+    "Gender baseline": {
+      "accuracy": 0.8015,
+      "precision": 0.7553,
+      "recall": 0.71,
+      "f1": 0.732,
+      "roc_auc": 0.784
+    },
+    "Logistic Regression": {
+      "accuracy": 0.8359,
+      "precision": 0.7822,
+      "recall": 0.79,
+      "f1": 0.7861,
+      "roc_auc": 0.8839
+    },
+    "Random Forest": {
+      "accuracy": 0.8511,
+      "precision": 0.8352,
+      "recall": 0.76,
+      "f1": 0.7958,
+      "roc_auc": 0.8972
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.8321,
+      "precision": 0.7917,
+      "recall": 0.76,
+      "f1": 0.7755,
+      "roc_auc": 0.8948
+    }
+  },
+  "feature_importance": {
+    "sex": 0.0857,
+    "name": 0.0609,
+    "pclass": 0.024,
+    "sibsp": 0.0157,
+    "cabin": 0.0142,
+    "parch": 0.0123,
+    "age": 0.0105,
+    "fare": 0.0027,
+    "ticket": -0.0007,
+    "embarked": -0.0045
+  }
+}
